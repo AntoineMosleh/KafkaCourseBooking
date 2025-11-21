@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CourseBookingCommand",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "courseId": { "type": "string", "format": "uuid" },
+    "studentId": { "type": "string", "format": "uuid" }
+  },
+  "required": ["id", "courseId", "studentId"]
+}
